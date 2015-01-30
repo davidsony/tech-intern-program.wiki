@@ -1,6 +1,4 @@
-Welcome to the intern program wiki!
-
-Goal: Design the best intern program in the world! 
+Help me design the best intern program in the world! What would a great intern experience include? 
 
 _Add comments and suggestions below. _
 
